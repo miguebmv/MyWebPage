@@ -1,6 +1,10 @@
 # Speaking page (new design).
 /speaking  /speaking.html  200
 
+# Short links for the two papers: they keep their own link preview, then jump to the card on the home page.
+/iheatapp          /iheatapp.html          200
+/climate-services  /climate-services.html  200
+
 # The previous V2 design lived under /v2 and has been retired.
 /v2/speaking       /speaking  301!
 /v2/speaking.html  /speaking  301!

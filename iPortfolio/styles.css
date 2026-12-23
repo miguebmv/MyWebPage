@@ -3131,3 +3131,28 @@ footer a:hover {
 .pub-aside .publication-link:focus-visible{outline:none}
 .pub-aside:has(.publication-link:focus-visible){outline:2px solid var(--ok);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.pub-aside,.pub-aside .publication-link b{transition:none}}
+
+/* Deep links from /iheatapp and /climate-services: land on the card and flag it briefly. */
+.pub-card {
+  scroll-margin-top: 48px;
+}
+
+.pub-card:target .pub-aside {
+  animation: pub-target-flash 2.4s ease-out 1;
+}
+
+@keyframes pub-target-flash {
+  0%, 35% {
+    box-shadow: 0 0 0 3px var(--data-field-accent);
+  }
+  100% {
+    box-shadow: 0 0 0 3px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-card:target .pub-aside {
+    animation: none;
+    box-shadow: 0 0 0 3px var(--data-field-accent);
+  }
+}
